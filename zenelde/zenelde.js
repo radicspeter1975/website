@@ -1427,5 +1427,6 @@ const listaT = [
 ["wVamVcfNm7U", "2026-10-30", "Hobo Blues Band - A vadászok gyülekezője (Vadászat)"],
 ["vvEAuYdhCq0", "2026-11-07", "Catatonia - Blues Song"],
 ["mVzTTbokNTE", "2026-11-17", "Sziámi - Ennyi"],
-["Y-t6RaHGl-0", "2026-11-21", "Pond - Van"]
+["Y-t6RaHGl-0", "2026-11-21", "Pond - Van"],
+["W8r-tXRLazs", "2026-11-29", "The Buggles - Video Killed The Radio Star"]
 ];
