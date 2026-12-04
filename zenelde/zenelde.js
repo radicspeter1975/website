@@ -246,7 +246,7 @@ const listaT = [
 ["lcrkIjFVQ0Q", "2009-08-14", "Hobo Blues Band - A hetedik"],
 ["9GkVhgIeGJQ", "2009-08-15", "The Cure - Boys Don't Cry"],
 ["meJ9Tluog1g", "2009-08-16", "Balaton - Újra ölt"],
-["ARXKvVeVtXg", "2009-08-17", "Pink Floyd - Empty Spaces (What Shall We Do Now?)"],
+["SGI9t7a4450", "2009-08-17", "Pink Floyd - Empty Spaces (What Shall We Do Now?)"],
 ["ST11_wWYLok", "2009-08-18", "Európa Kiadó - Mocskos idők"],
 ["q8mN3ACJiOY", "2009-08-19", "Cseh Tamás - Volt egy időszak…"],
 ["9Ky41lTtknU", "2009-08-20", "Vad Fruttik - Sárga Zsiguli"],
