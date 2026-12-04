@@ -1428,5 +1428,6 @@ const listaT = [
 ["vvEAuYdhCq0", "2026-11-07", "Catatonia - Blues Song"],
 ["mVzTTbokNTE", "2026-11-17", "Sziámi - Ennyi"],
 ["Y-t6RaHGl-0", "2026-11-21", "Pond - Van"],
-["W8r-tXRLazs", "2026-11-29", "The Buggles - Video Killed The Radio Star"]
+["W8r-tXRLazs", "2026-11-29", "The Buggles - Video Killed The Radio Star"],
+["sp86SkWKRQE", "2026-12-04", "Nirvana - School"]
 ];
