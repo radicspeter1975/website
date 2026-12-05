@@ -526,7 +526,7 @@ const listaT = [
 ["SGlEHS1-UwA", "2011-05-13", "Cool Head Clan - Szeresd a testem"],
 ["pP1XV-zPAPQ", "2011-05-14", "Cseh Tamás - József Attila"],
 ["AkpEfTTWsUA", "2011-05-15", "Dolák-Saly Róbert - Szerelmi vallomás"],
-["lo0_JsrWI_A", "2011-05-15", "Dolák Saly Róbert - A szél fú"],
+["lo0_JsrWI_A", "2011-05-15", "Dolák-Saly Róbert - A szél fú"],
 ["Vbz1XZ0S2UY", "2011-05-16", "Európa Kiadó - Toporzékolok a vágytól"],
 ["PdXxX0apSro", "2011-05-17", "Fürgerókalábak - Britni Szpírsz"],
 ["LOZuxwVk7TU", "2011-05-17", "Britney Spears - Toxic"],
