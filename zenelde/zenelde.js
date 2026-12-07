@@ -732,7 +732,7 @@ const listaT = [
 ["boanuwUMNNQ", "2014-06-25", "Metallica - Whiskey In The Jar"],
 ["q-Kje6e8LPY", "2014-08-19", "30Y - Szívemhez szorítom"],
 ["mOYZaiDZ7BM", "2014-08-27", "Rednex - Cotton Eye Joe"],
-["kXrqa-cIOCw", "2014-10-09", "L'art pour l'art - A nyálon lőtt lány balladája"],
+["vDQiVDokks0", "2014-10-09", "L'art pour l'art - A nyálon lőtt lány balladája"],
 ["t0eGVAUeDLA", "2014-10-17", "Grandaddy - Hewlett's Daughter"],
 ["MSHtDVTjNkw", "2014-10-17", "Grandaddy - Hewlett's Daughter (live)"],
 ["MCBSq7g9z0w", "2014-10-23", "Dido - Mary's in India"],
